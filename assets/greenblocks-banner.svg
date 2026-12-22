@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">GreenBlocks</title>
+  <desc id="desc">A geometric green landscape of stacked blocks with a leaf mark. Local actions, visible impact.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102d24"/><stop offset="1" stop-color="#214c38"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b5ddad" stroke-opacity=".09"/></pattern>
+    <clipPath id="clip"><rect width="1000" height="300" rx="22"/></clipPath>
+    <g id="block"><path d="M0 24 49 0 98 24 49 49Z" fill="#a7d790"/><path d="M0 24 49 49V99L0 74Z" fill="#5c9d70"/><path d="M49 49 98 24V74L49 99Z" fill="#367152"/><path d="M0 24 49 49 98 24M49 49V99" fill="none" stroke="#d1efc1" stroke-opacity=".35"/></g>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1000" height="300" fill="url(#bg)"/>
+    <rect width="1000" height="300" fill="url(#grid)"/>
+    <g fill="none" stroke="#b9dda8" stroke-opacity=".16"><circle cx="815" cy="154" r="110"/><circle cx="815" cy="154" r="140"/><circle cx="815" cy="154" r="171"/></g>
+    <g transform="translate(54 48)">
+      <rect width="42" height="42" rx="13" fill="#a7d790"/>
+      <path d="M21 8C11 12 9 19 13 26c4 6 13 7 19-2 3-6 0-12-11-16Z" fill="#214c38"/>
+      <path d="M21 10v23" stroke="#a7d790" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+    <text x="54" y="161" fill="#f3f8ed" font-family="Arial,Helvetica,sans-serif" font-size="64" font-weight="700" letter-spacing="-3">GreenBlocks</text>
+    <text x="57" y="202" fill="#c4d9c7" font-family="Arial,Helvetica,sans-serif" font-size="22">Local actions. Visible impact.</text>
+    <path d="M57 242h42" stroke="#a7d790" stroke-width="3" stroke-linecap="round"/>
+    <text x="113" y="247" fill="#a7d790" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2">HACKATHON PROTOTYPE</text>
+    <g transform="translate(684 144)"><use href="#block"/><use href="#block" x="98"/><use href="#block" x="49" y="-25"/><use href="#block" x="49" y="-75"/><use href="#block" x="98" y="-50"/></g>
+  </g>
+</svg>
