@@ -20,7 +20,7 @@
 
 GreenBlocks is a sustainability rewards prototype that makes everyday actions visible through points, activity history, and community features. It explores how a lightweight web experience could encourage actions such as recycling, taking transit, and reducing energy use.
 
-Built as a browser-based prototype for the **Cofounder Hackathon on March 27, 2026**.
+The original browser prototype was built during the **Cofounder Hackathon (NC State × UNC Charlotte), March 27, 2026**.
 
 ## Features
 
@@ -79,10 +79,17 @@ node --test tests/*.test.cjs
 | | |
 | --- | --- |
 | Event | Cofounder Hackathon |
+| Universities | NC State × UNC Charlotte (UNCC) |
 | Date | March 27, 2026 |
 | Project | GreenBlocks |
 | Repository | [trishsai/GreenBlocks](https://github.com/trishsai/GreenBlocks) |
 | Status | Hackathon prototype |
+
+## Development history
+
+The [March 27 commit history](https://github.com/trishsai/GreenBlocks/commits/main/?since=2026-03-27&until=2026-03-27) records the original hackathon prototype, including its interface, activity dashboard, and rewards flow.
+
+The December 22 repository updates organized the project for GitHub and made it easier to understand and run. They added the README and banner, plus registration tests and local password-handling improvements. The core prototype originated at the hackathon.
 
 ## Next steps
 
